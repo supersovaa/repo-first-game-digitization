@@ -7,6 +7,16 @@ description: Use when digitizing an analog game from rules on its official websi
 
 Use the official rules as source material. When recording adopted rules, update the repository’s rule canon. When translating them into digital behavior, use the repository canons as the working sources and record the design in its own canon.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 調査・比較 | 公式のゲームルールや裁定を調査する |
+| 要件 | デジタル化するゲームのルールを確定する |
+| 設計 | ゲームルールをデジタルの振る舞いに対応させる |
+| 文書の作成・改訂 | ゲームのルール正本・設計正本を更新する |
+| 実装 | 公式ルールに基づいてゲームを実装する |
+
 ## Core model
 
 Treat the official website as the source material, the rule canon as the project's complete game-rule reference, and the design canon as the record of how those rules become digital behavior.
